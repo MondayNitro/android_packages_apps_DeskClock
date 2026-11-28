@@ -8,8 +8,10 @@ android {
 
     defaultConfig {
         applicationId "com.android.deskclock"
-        minSdkVersion 27
-        targetSdkVersion 34
+        minSdkVersion 35
+        targetSdkVersion 35
+        versionCode 35
+        versionName "15"
     }
 
     buildTypes {
@@ -18,6 +20,7 @@ android {
         }
         release {
             minifyEnabled true
+            shrinkResources true
             proguardFiles 'proguard.flags'
         }
     }
