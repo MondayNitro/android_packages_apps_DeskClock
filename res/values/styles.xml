@@ -97,7 +97,7 @@
         <item name="layout_constraintDimensionRatio">1:1</item>
         <item name="autoSizeMaxTextSize">36sp</item>
         <item name="autoSizeTextType">uniform</item>
-        <item name="backgroundTint">?attr/colorSurfaceVariant</item>
+        <item name="backgroundTint">?attr/colorSurfaceContainerHighest</item>
         <item name="android:textColor">?attr/colorOnSurface</item>
     </style>
 
@@ -108,9 +108,9 @@
 
     <style name="Widget.TimePicker" parent="android:Widget.Material.TimePicker">
         <item name="android:background">?attr/colorSurface</item>
-        <item name="android:headerBackground">?attr/colorSurfaceVariant</item>
-        <item name="android:numbersBackgroundColor">?attr/colorSurfaceVariant</item>
-        <item name="android:numbersSelectorColor">?attr/colorAccent</item>
+        <item name="android:headerBackground">?attr/colorSurfaceContainerHigh</item>
+        <item name="android:numbersBackgroundColor">?attr/colorSurfaceContainerHigh</item>
+        <item name="android:numbersSelectorColor">?attr/colorPrimary</item>
     </style>
 
     <style name="AlertDialogTheme" parent="@style/ThemeOverlay.AppCompat.Dialog.Alert">
@@ -143,7 +143,7 @@
     </style>
 
     <style name="SnackBarStyle" parent="@style/Widget.Material3.Snackbar">
-        <item name="backgroundTint">?attr/colorSurfaceVariant</item>
+        <item name="backgroundTint">?attr/colorSurfaceContainerHighest</item>
         <item name="android:layout_margin">@null</item>
         <item name="android:layout_marginLeft">8.0dip</item>
         <item name="android:layout_marginTop">8.0dip</item>
