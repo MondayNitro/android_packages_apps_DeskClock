@@ -23,7 +23,6 @@
              band next to the tone-6 window background. Use the Expressive container role
              so the navigation bar stays in the same tonal family as the app background. -->
         <item name="android:navigationBarColor">?attr/colorSurfaceContainer</item>
-        <item name="android:navigationBarDividerColor">@android:color/transparent</item>
         <item name="popupMenuBackground">@drawable/popup_background</item>
         <item name="floatingActionButtonStyle">@style/Widget.DeskClock.FloatingActionButton</item>
 
